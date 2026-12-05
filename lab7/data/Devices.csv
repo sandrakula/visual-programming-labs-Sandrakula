@@ -1,0 +1,11 @@
+Name,Type,Status,Purchase date
+ESP32 DevKit,Microcontroller,Available,09/10/2025
+Arduino Uno,Microcontroller,Available,08/15/2025
+Raspberry Pi 4,SBC,In use,07/20/2025
+DHT22 Sensor,Sensor,Available,10/01/2025
+HC-SR04,Sensor,In use,06/12/2025
+ESP8266 NodeMCU,Microcontroller,Available,09/05/2025
+Relay Module,Module,Available,05/18/2025
+OLED Display,Display,In use,04/22/2025
+RFID RC522,Sensor,Available,11/02/2025
+BMP280,Sensor,In repair,03/14/2025

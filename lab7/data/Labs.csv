@@ -1,0 +1,11 @@
+Name,Date,Status,Duration
+Temperature monitoring,11/12/2026,Completed,60
+Ultrasonic distance measurement,11/16/2026,Completed,45
+ESP32 Wi-Fi connection test,11/19/2026,Completed,50
+Arduino LED control,11/23/2026,Completed,40
+Raspberry Pi sensor gateway,12/03/2026,In progress,90
+RFID access control,12/04/2026,In progress,75
+OLED display output,12/05/2026,In progress,50
+ESP8266 MQTT communication,12/09/2026,Planned,75
+Relay automation,12/11/2026,Planned,60
+Atmospheric pressure measurement,12/14/2026,Planned,55

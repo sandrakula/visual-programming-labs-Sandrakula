@@ -1,0 +1,11 @@
+Name,Priority,Deadline,Status
+Prepare sensor wiring,Medium,11/11/2026,Done
+Calibrate distance sensor,Medium,11/16/2026,Done
+Test Wi-Fi connection,High,11/19/2026,Done
+Configure Arduino pins,Low,11/23/2026,Done
+Set up Raspberry Pi gateway,High,12/07/2026,In progress
+Register RFID cards,Medium,12/07/2026,In progress
+Design OLED output,Low,12/08/2026,In progress
+Configure MQTT broker,High,12/09/2026,To do
+Test relay switching,High,12/11/2026,To do
+Record pressure readings,Medium,12/14/2026,To do
