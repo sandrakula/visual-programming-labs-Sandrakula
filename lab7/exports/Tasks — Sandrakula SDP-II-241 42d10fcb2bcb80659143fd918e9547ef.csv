@@ -1,0 +1,11 @@
+﻿Name,Priority,Deadline,Status,Lab,Result,Mark done
+Prepare sensor wiring,Medium,"November 11, 2026",Done,Temperature monitoring (Temperature%20monitoring%2042d10fcb2bcb806994dcc2060d9d41ed.md),Completed,
+Calibrate distance sensor,Medium,"November 16, 2026",Done,Ultrasonic distance measurement (Ultrasonic%20distance%20measurement%2042d10fcb2bcb80bc8097d2a09e4a8339.md),Completed,
+Test Wi-Fi connection,High,"November 19, 2026",Done,ESP32 Wi-Fi connection test (ESP32%20Wi-Fi%20connection%20test%2042d10fcb2bcb8093bdd7dab6c486be4c.md),Completed,
+Configure Arduino pins,Low,"November 23, 2026",Done,Arduino LED control (Arduino%20LED%20control%2042d10fcb2bcb809e8a86c854e68d9f22.md),Completed,
+Set up Raspberry Pi gateway,High,"December 7, 2026",In progress,Raspberry Pi sensor gateway (Raspberry%20Pi%20sensor%20gateway%2042d10fcb2bcb8098b69cea8f9649ebf2.md),Pending,
+Register RFID cards,Medium,"December 7, 2026",In progress,RFID access control (RFID%20access%20control%2042d10fcb2bcb80839125d6ff277c385c.md),Pending,
+Design OLED output,Low,"December 8, 2026",In progress,OLED display output (OLED%20display%20output%2042d10fcb2bcb809f9714f47944751371.md),Pending,
+Configure MQTT broker,High,"December 9, 2026",To do,ESP8266 MQTT communication (ESP8266%20MQTT%20communication%2042d10fcb2bcb80b588bcd81063e91e70.md),Pending,
+Test relay switching,High,"December 11, 2026",To do,Relay automation (Relay%20automation%2042d10fcb2bcb80bcb342ec4c05efe196.md),Pending,
+Record pressure readings,Medium,"December 14, 2026",To do,Atmospheric pressure measurement (Atmospheric%20pressure%20measurement%2042d10fcb2bcb80caa612d4edb5e1563d.md),Pending,

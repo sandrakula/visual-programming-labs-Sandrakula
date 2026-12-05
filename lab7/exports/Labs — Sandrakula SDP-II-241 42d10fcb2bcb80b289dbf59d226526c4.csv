@@ -1,0 +1,11 @@
+﻿Name,Date,Status,Device,Duration
+Temperature monitoring,"November 12, 2026",Completed,DHT22 Sensor (DHT22%20Sensor%2042d10fcb2bcb8004a56bf72b515998a0.md),60
+Ultrasonic distance measurement,"November 16, 2026",Completed,HC-SR04 (HC-SR04%2042d10fcb2bcb8064989ccfccd0def9b4.md),45
+ESP32 Wi-Fi connection test,"November 19, 2026",Completed,ESP32 DevKit (ESP32%20DevKit%2042d10fcb2bcb804e8502e8bdfd4eaaaf.md),50
+Arduino LED control,"November 23, 2026",Completed,Arduino Uno (Arduino%20Uno%2042d10fcb2bcb806190acf5d727d3ac6c.md),40
+Raspberry Pi sensor gateway,"December 3, 2026",In progress,Raspberry Pi 4 (Raspberry%20Pi%204%2042d10fcb2bcb8097aa79f7fcf2bca847.md),90
+RFID access control,"December 4, 2026",In progress,RFID RC522 (RFID%20RC522%2042d10fcb2bcb8057816cfcb92a12cd0d.md),75
+OLED display output,"December 5, 2026",In progress,OLED Display (OLED%20Display%2042d10fcb2bcb8011be11f97c063e92a5.md),50
+ESP8266 MQTT communication,"December 9, 2026",Planned,ESP8266 NodeMCU (ESP8266%20NodeMCU%2042d10fcb2bcb80a385a7e2a1236c95cf.md),75
+Relay automation,"December 11, 2026",Planned,Relay Module (Relay%20Module%2042d10fcb2bcb80eb9e7ccec08a2abc77.md),60
+Atmospheric pressure measurement,"December 14, 2026",Planned,BMP280 (BMP280%2042d10fcb2bcb8000acb4e6938cc11c36.md),55

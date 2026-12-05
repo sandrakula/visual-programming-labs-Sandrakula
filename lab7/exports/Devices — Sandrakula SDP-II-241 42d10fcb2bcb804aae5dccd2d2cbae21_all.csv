@@ -1,0 +1,11 @@
+﻿Name,Purchase date,Status,Type
+DHT22 Sensor,"October 1, 2025",Available,Sensor
+ESP32 DevKit,"September 10, 2025",Available,Microcontroller
+Raspberry Pi 4,"July 20, 2025",In use,SBC
+Arduino Uno,"August 15, 2025",Available,Microcontroller
+HC-SR04,"June 12, 2025",In use,Sensor
+ESP8266 NodeMCU,"September 5, 2025",Available,Microcontroller
+Relay Module,"May 18, 2025",Available,Module
+OLED Display,"April 22, 2025",In use,Display
+RFID RC522,"November 2, 2025",Available,Sensor
+BMP280,"March 14, 2025",In repair,Sensor
