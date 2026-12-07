@@ -1,0 +1,220 @@
+[
+  {
+    "label": "Second page",
+    "request": {
+      "method": "GET",
+      "path": "/measurements?page=2&per_page=5&sort=asc"
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "itemsReceived": 5,
+        "curPage": 2,
+        "nextPage": null,
+        "prevPage": 1,
+        "offset": 0,
+        "perPage": 5,
+        "itemsTotal": 10,
+        "pageTotal": 2,
+        "items": [
+          {
+            "id": 6,
+            "lab_id": 6,
+            "name": "RFID tag read time",
+            "value": 53.2,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796376600000
+          },
+          {
+            "id": 7,
+            "lab_id": 7,
+            "name": "OLED refresh time",
+            "value": 26.4,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796377500000
+          },
+          {
+            "id": 8,
+            "lab_id": 8,
+            "name": "MQTT round-trip latency",
+            "value": 86.3,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796378400000
+          },
+          {
+            "id": 9,
+            "lab_id": 9,
+            "name": "Relay coil voltage",
+            "value": 4.96,
+            "unit": "V",
+            "is_valid": true,
+            "measured_at": 1796379300000
+          },
+          {
+            "id": 10,
+            "lab_id": 10,
+            "name": "Bench pressure reading",
+            "value": 1008.46,
+            "unit": "hPa",
+            "is_valid": false,
+            "measured_at": 1796380200000
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "Explicit ascending sort",
+    "request": {
+      "method": "GET",
+      "path": "/measurements?page=1&per_page=5&sort=asc"
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "itemsReceived": 5,
+        "curPage": 1,
+        "nextPage": 2,
+        "prevPage": null,
+        "offset": 0,
+        "perPage": 5,
+        "itemsTotal": 10,
+        "pageTotal": 2,
+        "items": [
+          {
+            "id": 1,
+            "lab_id": 1,
+            "name": "Ambient temperature",
+            "value": 23.5,
+            "unit": "C",
+            "is_valid": true,
+            "measured_at": 1796372100000
+          },
+          {
+            "id": 2,
+            "lab_id": 2,
+            "name": "Target distance",
+            "value": 42.7,
+            "unit": "cm",
+            "is_valid": true,
+            "measured_at": 1796373000000
+          },
+          {
+            "id": 3,
+            "lab_id": 3,
+            "name": "Wi-Fi association time",
+            "value": 812.4,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796373900000
+          },
+          {
+            "id": 4,
+            "lab_id": 4,
+            "name": "LED forward voltage",
+            "value": 1.94,
+            "unit": "V",
+            "is_valid": true,
+            "measured_at": 1796374800000
+          },
+          {
+            "id": 5,
+            "lab_id": 5,
+            "name": "Gateway ingestion delay",
+            "value": 36.8,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796375700000
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "Descending sort",
+    "request": {
+      "method": "GET",
+      "path": "/measurements?page=1&per_page=5&sort=desc"
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "itemsReceived": 5,
+        "curPage": 1,
+        "nextPage": 2,
+        "prevPage": null,
+        "offset": 0,
+        "perPage": 5,
+        "itemsTotal": 10,
+        "pageTotal": 2,
+        "items": [
+          {
+            "id": 10,
+            "lab_id": 10,
+            "name": "Bench pressure reading",
+            "value": 1008.46,
+            "unit": "hPa",
+            "is_valid": false,
+            "measured_at": 1796380200000
+          },
+          {
+            "id": 9,
+            "lab_id": 9,
+            "name": "Relay coil voltage",
+            "value": 4.96,
+            "unit": "V",
+            "is_valid": true,
+            "measured_at": 1796379300000
+          },
+          {
+            "id": 8,
+            "lab_id": 8,
+            "name": "MQTT round-trip latency",
+            "value": 86.3,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796378400000
+          },
+          {
+            "id": 7,
+            "lab_id": 7,
+            "name": "OLED refresh time",
+            "value": 26.4,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796377500000
+          },
+          {
+            "id": 6,
+            "lab_id": 6,
+            "name": "RFID tag read time",
+            "value": 53.2,
+            "unit": "ms",
+            "is_valid": true,
+            "measured_at": 1796376600000
+          }
+        ]
+      }
+    }
+  },
+  {
+    "label": "Reject invalid sort",
+    "request": {
+      "method": "GET",
+      "path": "/measurements?sort=sideways"
+    },
+    "response": {
+      "status": 400,
+      "body": {
+        "code": "ERROR_CODE_INPUT_ERROR",
+        "message": "Input \"sideways\" is not one of the allowable values.",
+        "payload": {
+          "param": "sort"
+        }
+      }
+    }
+  }
+]
