@@ -1,0 +1,11 @@
+id,name,device_id,duration_minutes,status,created_at
+1,Temperature monitoring,4,60,Completed,2026-12-01T08:00:00Z
+2,Ultrasonic distance measurement,5,45,Completed,2026-12-01T09:00:00Z
+3,ESP32 Wi-Fi connection test,1,50,Completed,2026-12-01T10:00:00Z
+4,Arduino LED control,2,40,Completed,2026-12-01T11:00:00Z
+5,Raspberry Pi sensor gateway,3,90,In progress,2026-12-02T08:00:00Z
+6,RFID access control,9,75,Completed,2026-12-02T09:00:00Z
+7,OLED display output,8,50,Completed,2026-12-02T10:00:00Z
+8,ESP8266 MQTT communication,6,75,In progress,2026-12-02T11:00:00Z
+9,Relay automation,7,60,Completed,2026-12-03T08:00:00Z
+10,Atmospheric pressure measurement,10,55,Planned,2026-12-03T09:00:00Z
